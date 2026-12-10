@@ -1,0 +1,7 @@
+### Como instalar las librerias en cualquier proyecto ###
+
+- powershell 
+python -m pip install git+https://github.com/acruzca/python-utilidades.git
+
+- o una version especifica
+python -m pip install git+https://github.com/acruzca/python-utilidades.git@v0.2.0
