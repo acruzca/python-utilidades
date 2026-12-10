@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-utilidades"
+version = "0.2.0"
+description = "Utilidades para trabajar con datos en español"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.2", "openpyxl>=3.1", "matplotlib>=3.8", "tzdata>=2024.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
